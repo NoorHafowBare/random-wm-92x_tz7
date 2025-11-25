@@ -22,3 +22,20 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# ingoring environment files
+.env
+
+#ingoring database files
+waste2wealth.db 
+
+# python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+#virtual environments
+.venv/
+env/
+venv/
