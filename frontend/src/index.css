@@ -1,0 +1,238 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Dashboard Black & Light Theme */
+    --background: 0 0% 98%; /* Light background */
+    --foreground: 0 0% 10%; /* Black text */
+
+    --card: 0 0% 100%; /* White cards */
+    --card-foreground: 0 0% 10%; /* Black text on cards */
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 10%;
+
+    --primary: 0 0% 0%; /* Black - Primary color */
+    --primary-foreground: 0 0% 100%; /* White text on primary */
+
+    --secondary: 0 0% 96%; /* Light gray - Secondary color */
+    --secondary-foreground: 0 0% 10%; /* Black text on secondary */
+
+    --muted: 0 0% 96%;
+    --muted-foreground: 0 0% 45%;
+
+    --accent: 0 0% 90%; /* Light accent */
+    --accent-foreground: 0 0% 10%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 0 0% 90%;
+    --input: 0 0% 96%;
+    --ring: 0 0% 0%;
+
+    --radius: 0.75rem;
+
+    /* Dashboard Custom Design Tokens */
+    --dashboard-primary: 0 0% 0%; /* Black */
+    --dashboard-secondary: 0 0% 96%; /* Light */
+    --dashboard-light: 0 0% 98%; /* Very light background */
+    --dashboard-dark: 0 0% 10%; /* Dark text */
+    
+    /* Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(var(--dashboard-primary)), hsl(var(--dashboard-primary) / 0.8));
+    --gradient-accent: linear-gradient(135deg, hsl(var(--dashboard-secondary)), hsl(var(--dashboard-secondary) / 0.8));
+    
+    /* Shadows */
+    --shadow-soft: 0 4px 6px -1px hsl(var(--dashboard-primary) / 0.1);
+    --shadow-medium: 0 10px 15px -3px hsl(var(--dashboard-primary) / 0.1);
+    --shadow-large: 0 25px 50px -12px hsl(var(--dashboard-primary) / 0.15);
+    
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    --sidebar-background: 0 0% 0%; /* Black sidebar */
+
+    --sidebar-foreground: 0 0% 100%; /* White text */
+
+    --sidebar-primary: 0 0% 100%; /* White for active items */
+
+    --sidebar-primary-foreground: 0 0% 0%; /* Black text on active */
+
+    --sidebar-accent: 0 0% 10%; /* Dark gray for hover */
+
+    --sidebar-accent-foreground: 0 0% 100%; /* White text on hover */
+
+    --sidebar-border: 0 0% 20%; /* Dark border */
+
+    --sidebar-ring: 0 0% 100%;
+  }
+
+  .dark {
+    /* Dark Mode - Inverted Black & Light Theme */
+    --background: 0 0% 10%; /* Dark background */
+    --foreground: 0 0% 98%; /* Light text */
+
+    --card: 0 0% 15%; /* Dark cards */
+    --card-foreground: 0 0% 98%; /* Light text on cards */
+
+    --popover: 0 0% 15%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 0 0% 98%; /* Light - Primary color in dark mode */
+    --primary-foreground: 0 0% 10%; /* Dark text on primary */
+
+    --secondary: 0 0% 20%; /* Dark gray - Secondary color */
+    --secondary-foreground: 0 0% 98%; /* Light text on secondary */
+
+    --muted: 0 0% 20%;
+    --muted-foreground: 0 0% 65%;
+
+    --accent: 0 0% 25%; /* Dark accent */
+    --accent-foreground: 0 0% 98%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 0 0% 25%;
+    --input: 0 0% 20%;
+    --ring: 0 0% 98%;
+    
+    /* Dark Mode Sidebar */
+    --sidebar-background: 0 0% 5%; /* Very dark sidebar */
+    --sidebar-foreground: 0 0% 98%; /* Light text */
+    --sidebar-primary: 0 0% 98%; /* Light for active items */
+    --sidebar-primary-foreground: 0 0% 10%; /* Dark text on active */
+    --sidebar-accent: 0 0% 15%; /* Dark gray for hover */
+    --sidebar-accent-foreground: 0 0% 98%; /* Light text on hover */
+    --sidebar-border: 0 0% 25%; /* Light border */
+    --sidebar-ring: 0 0% 98%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Open Sans', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+  }
+
+  /* Ensure form inputs have transparent backgrounds */
+  input[type="text"],
+  input[type="email"],
+  input[type="password"],
+  input[type="tel"],
+  input[type="number"],
+  textarea,
+  select {
+    background-color: transparent !important;
+  }
+
+  /* Prevent autofill from changing background */
+  input:-webkit-autofill,
+  input:-webkit-autofill:hover,
+  input:-webkit-autofill:focus,
+  input:-webkit-autofill:active {
+    -webkit-box-shadow: 0 0 0 30px transparent inset !important;
+    -webkit-text-fill-color: hsl(var(--foreground)) !important;
+    background-color: transparent !important;
+    transition: background-color 5000s ease-in-out 0s;
+  }
+
+  .dark input[type="text"],
+  .dark input[type="email"],
+  .dark input[type="password"],
+  .dark input[type="tel"],
+  .dark input[type="number"],
+  .dark textarea,
+  .dark select {
+    background-color: transparent !important;
+  }
+
+  .dark input:-webkit-autofill,
+  .dark input:-webkit-autofill:hover,
+  .dark input:-webkit-autofill:focus,
+  .dark input:-webkit-autofill:active {
+    -webkit-box-shadow: 0 0 0 30px transparent inset !important;
+    -webkit-text-fill-color: hsl(var(--foreground)) !important;
+    background-color: transparent !important;
+    transition: background-color 5000s ease-in-out 0s;
+  }
+
+  /* Prevent focus from changing background */
+  input:focus,
+  input:focus-visible,
+  input:active,
+  textarea:focus,
+  textarea:focus-visible,
+  textarea:active,
+  select:focus,
+  select:focus-visible,
+  select:active {
+    background-color: transparent !important;
+  }
+
+  .dark input:focus,
+  .dark input:focus-visible,
+  .dark input:active,
+  .dark textarea:focus,
+  .dark textarea:focus-visible,
+  .dark textarea:active,
+  .dark select:focus,
+  .dark select:focus-visible,
+  .dark select:active {
+    background-color: transparent !important;
+  }
+}
+
+/* CMME Custom Component Styles */
+@layer components {
+  .hero-text {
+    @apply text-4xl md:text-6xl font-bold text-white leading-tight;
+    font-family: 'Poppins', sans-serif;
+  }
+
+  .section-title {
+    @apply text-3xl md:text-4xl font-bold text-primary mb-6;
+    font-family: 'Poppins', sans-serif;
+  }
+
+  .card-hover {
+    @apply transition-all duration-300 hover:shadow-[var(--shadow-medium)] hover:-translate-y-1;
+  }
+
+  .btn-primary {
+    @apply bg-primary text-primary-foreground hover:bg-primary/90 px-6 py-3 rounded-lg font-semibold transition-all duration-300 hover:scale-105;
+  }
+
+  .btn-accent {
+    @apply bg-accent text-accent-foreground hover:bg-accent/90 px-6 py-3 rounded-lg font-semibold transition-all duration-300 hover:scale-105;
+  }
+
+  .gradient-text {
+    @apply bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent;
+  }
+
+  .fade-in {
+    @apply opacity-0 translate-y-8 transition-all duration-700 ease-out;
+  }
+
+  .fade-in.animate {
+    @apply opacity-100 translate-y-0;
+  }
+}

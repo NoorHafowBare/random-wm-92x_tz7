@@ -1,0 +1,68 @@
+# ==========================================
+# WASTE2WEALTH BACKEND REQUIREMENTS
+# ==========================================
+# Smart Waste Collection & Recycling Platform
+# Python 3.12+ Required
+# ==========================================
+
+# Core Framework
+Flask==3.0.0                    # Main web framework
+Flask-RESTful==0.3.10          # RESTful API development
+Flask-CORS==4.0.0              # Cross-Origin Resource Sharing
+Werkzeug==3.0.1                # WSGI utilities
+
+# Database & ORM
+Flask-SQLAlchemy==3.1.1        # SQLAlchemy integration for Flask
+SQLAlchemy==2.0.25             # Python SQL toolkit and ORM
+Flask-Migrate==4.0.5           # Database migrations
+alembic==1.13.1                # Database migration tool
+
+# Authentication & Security
+PyJWT==2.8.0                   # JSON Web Token implementation
+bcrypt==4.1.2                  # Password hashing
+flask-bcrypt==1.0.1            # Flask integration for bcrypt
+
+# Data Validation & Serialization
+marshmallow==3.20.2            # Object serialization/deserialization
+flask-marshmallow==0.15.0      # Flask integration for marshmallow
+marshmallow-sqlalchemy==0.29.0 # SQLAlchemy integration for marshmallow
+
+# Email & Notifications
+Flask-Mail==0.9.1              # Email sending capabilities
+email-validator==2.1.0         # Email validation
+
+# HTTP Client & Utilities
+requests==2.31.0               # HTTP library
+python-dotenv==1.0.0           # Environment variables from .env
+click==8.1.7                   # Command line interface creation
+
+# Development & Testing
+pytest==7.4.3                  # Testing framework
+pytest-flask==1.3.0            # Flask testing utilities
+pytest-cov==4.1.0              # Coverage reporting
+factory-boy==3.3.0             # Test data generation
+
+# Production Server
+gunicorn==21.2.0               # WSGI HTTP Server
+gevent==23.9.1                 # Coroutine-based networking
+
+# Real-time Communication
+python-socketio==5.10.0            # WebSocket server for real-time chat
+python-magic==0.4.27               # File type detection
+Pillow==10.1.0                     # Image processing
+
+# Utilities
+python-dateutil==2.8.2        # Date/time utilities
+pytz==2023.3                   # Timezone calculations
+uuid==1.30                     # UUID generation
+
+# Logging & Monitoring
+structlog==23.2.0              # Structured logging
+
+# ==========================================
+# OPTIONAL PRODUCTION DEPENDENCIES
+# ==========================================
+# Uncomment for production deployment:
+# psycopg2-binary==2.9.9       # PostgreSQL adapter
+# supervisor==4.2.5            # Process control system
+# newrelic==9.2.0              # Application monitoring

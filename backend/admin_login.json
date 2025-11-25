@@ -1,0 +1,23 @@
+{
+  "message": "Success",
+  "tokens": {
+    "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiNDYxNTJkMzUtMGRiOS00MzJhLWFiMDMtYWI4NmJkOTdmYjg0IiwiZW1haWwiOiJ3YXN0ZWNvbnRyb2xzeXN0ZW1AZ21haWwuY29tIiwidXNlcl90eXBlIjoiYWRtaW4iLCJyb2xlcyI6W10sImlhdCI6MTc1ODUzNTQ4MywiZXhwIjoxNzU4NjIxODgzLCJ0eXBlIjoiYWNjZXNzIn0.mERA87Bcfj1hDCMTDdbjLGq9JnIy2_uKJ0G5p9iSuvA",
+    "expires_in": 86400,
+    "refresh_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiNDYxNTJkMzUtMGRiOS00MzJhLWFiMDMtYWI4NmJkOTdmYjg0IiwianRpIjoiOTM5NGJkMWItY2RjYy00YzcyLWI2NGYtZTc5OGFlNTgwNTcwIiwiaWF0IjoxNzU4NTM1NDgzLCJleHAiOjE3NjExMjc0ODMsInR5cGUiOiJyZWZyZXNoIn0.1kxwrPKyt-tLA_tjxgwztKW-ATzcg2F7nEpXgKj5Mhc",
+    "token_type": "Bearer"
+  },
+  "user": {
+    "country": "Kenya",
+    "created_at": "2025-09-22T09:22:08.774805",
+    "email": "wastecontrolsystem@gmail.com",
+    "full_name": "Waste2Wealth Admin",
+    "id": "46152d35-0db9-432a-ab03-ab86bd97fb84",
+    "is_active": true,
+    "is_verified": true,
+    "last_login": "2025-09-22T10:04:42.864479",
+    "must_change_password": false,
+    "phone": "admin_phone",
+    "updated_at": "2025-09-22T10:04:42.876676",
+    "user_type": "admin"
+  }
+}
